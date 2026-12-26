@@ -9,6 +9,8 @@ new DatePicker { Date = new DateTime(2026, 1, 2), Format = "ddd dd/MMM/yyyy" };
 
 The same format with "-" instead shows `ven. 02-janv.-2026`.
 
+Reported as https://github.com/dotnet/maui/issues/42475.
+
 ## Run it
 
 On a Mac with Apple silicon, Xcode 27.2 and the .NET SDK 11.0.100 or a later 11.0.1xx:
